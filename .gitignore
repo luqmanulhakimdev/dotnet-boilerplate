@@ -1,0 +1,17 @@
+## .NET Core
+bin/
+obj/
+out/
+*.user
+*.suo
+*.cache
+*.log
+*.vsidx
+.vs/
+.vscode/
+.idea/
+TestResults/
+coverage/
+*.trx
+.env
+*.local
